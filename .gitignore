@@ -1,0 +1,12 @@
+# Compiled binary (build output of `make`)
+/matrix
+
+# Object files / build artifacts
+*.o
+*.obj
+*.a
+*.so
+
+# Editor / OS cruft
+*~
+.DS_Store
